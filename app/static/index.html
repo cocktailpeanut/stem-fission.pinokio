@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Stem Fission</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-view="start">
+<header id="top">
+  <h1><img src="icon.svg" alt="" width="32" height="32">Stem Fission</h1>
+  <div id="song"><h2 id="title"></h2><span id="detail"></span></div>
+  <span id="device"></span>
+  <button id="again" class="button">New song</button>
+</header>
+
+<main id="tracks">
+  <div id="corner"></div>
+  <div id="ruler"><canvas></canvas></div>
+  <div id="lanes"></div>
+  <div id="playhead" aria-hidden="true"></div>
+  <div id="hover" aria-hidden="true"><span></span></div>
+
+  <section id="start">
+    <div class="intro">
+      <img src="icon.svg" alt="" width="104" height="104">
+      <h2>Split a song into stems</h2>
+      <p>Get the vocals, drums, bass and everything else as separate tracks.</p>
+      <fieldset>
+        <legend>Quality</legend>
+        <label><input type="radio" name="quality" value="fast" checked><b>Fast</b><span>Good separation in minutes</span></label>
+        <label><input type="radio" name="quality" value="best"><b>Best</b><span id="best-note">Cleanest separation, much slower</span></label>
+      </fieldset>
+      <label id="choose" class="button primary"><input id="file" type="file" accept="audio/*,video/*,.flac,.m4a,.ogg,.opus,.aiff,.wma">Choose a song</label>
+      <p class="hint">or drop an audio or video file anywhere</p>
+      <p id="error" role="alert" hidden></p>
+    </div>
+  </section>
+
+  <section id="working">
+    <div class="job">
+      <h2></h2>
+      <canvas id="mixture" aria-hidden="true"></canvas>
+      <progress id="progress" max="1" aria-labelledby="stage"></progress>
+      <div class="status"><span id="stage" role="status"></span><button id="cancel" class="button">Cancel</button></div>
+    </div>
+  </section>
+</main>
+
+<footer id="bar">
+  <div id="transport">
+    <button id="rewind" class="icon" aria-label="Back to start" title="Back to start (Home)" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2.5v14H6zM19 5v14L9.5 12z"/></svg></button>
+    <button id="play" aria-label="Play" title="Play or pause (Space)" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7.5 4.5v15l12-7.5z"/><path class="i-pause" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button>
+    <output id="time"><b>0:00.0</b><span></span></output>
+  </div>
+  <div id="export">
+    <div class="segmented" role="radiogroup" aria-label="Download format">
+      <label><input type="radio" name="format" value="wav" checked>WAV</label>
+      <label><input type="radio" name="format" value="mp3">MP3</label>
+    </div>
+    <a id="all" class="button primary" download>Download all</a>
+  </div>
+</footer>
+
+<template id="lane">
+  <section class="lane">
+    <div class="head">
+      <h3></h3>
+      <a class="icon save" download><svg viewBox="0 0 24 24" aria-hidden="true"><path class="line" d="M12 4v11m-4.5-4.5L12 15l4.5-4.5M5 19.5h14"/></svg></a>
+      <div class="switches">
+        <button class="mute" aria-pressed="false">Mute</button>
+        <button class="solo" aria-pressed="false">Solo</button>
+      </div>
+      <div class="level">
+        <input class="volume" type="range" min="-48" max="6" step="0.5" value="0" title="Double-click to reset">
+        <output>0.0 dB</output>
+        <div class="meter" aria-hidden="true"><i></i></div>
+      </div>
+    </div>
+    <canvas class="wave"></canvas>
+  </section>
+</template>
+<script src="app.js"></script>
+</body>
+</html>

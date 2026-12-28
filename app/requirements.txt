@@ -1,0 +1,5 @@
+# Pinned: engine.py builds on the internals of this version.
+stem-fission @ git+https://github.com/facebookresearch/stem-fission@c8c32fd84a2dd9cab48334229c3c7e0a0881442d
+fastapi
+uvicorn
+numpy

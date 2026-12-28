@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 256 256">
+  <title>Stem Fission — Opal Orbit</title>
+  <desc>An indigo note framed by two continuous orbits, each widening into a flat, color-matched electron.</desc>
+  <defs>
+    <clipPath id="plate">
+      <path d="M128 20 H155 C181 20 194 20 207 27 C217 32 224 39 229 49 C236 62 236 75 236 101 V155 C236 181 236 194 229 207 C224 217 217 224 207 229 C194 236 181 236 155 236 H101 C75 236 62 236 49 229 C39 224 32 217 27 207 C20 194 20 181 20 155 V101 C20 75 20 62 27 49 C32 39 39 32 49 27 C62 20 75 20 101 20 Z" fill="#ffffff" />
+    </clipPath>
+    <linearGradient id="base" x1="0.2" y1="0" x2="0.8" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0.0" stop-color="#fffbff" stop-opacity="1" />
+      <stop offset="0.48" stop-color="#e9e9ff" stop-opacity="1" />
+      <stop offset="1.0" stop-color="#c2b7fe" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="lip" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.54" />
+      <stop offset="0.27" stop-color="#ffffff" stop-opacity="0.08" />
+      <stop offset="0.72" stop-color="#ffffff" stop-opacity="0.04" />
+      <stop offset="1" stop-color="#000011" stop-opacity="0.20" />
+    </linearGradient>
+    <radialGradient id="aura0" cx="75" cy="63" r="145" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.91" />
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="aura1" cx="205" cy="185" r="111" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffb0ea" stop-opacity="0.43" />
+      <stop offset="1" stop-color="#ffb0ea" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="aura2" cx="55" cy="195" r="87" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#75cfff" stop-opacity="0.4" />
+      <stop offset="1" stop-color="#75cfff" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="arc1" x1="-91" y1="0" x2="91" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#962fff" stop-opacity="1" />
+      <stop offset="0.3333333333333333" stop-color="#fe5aff" stop-opacity="1" />
+      <stop offset="0.6666666666666666" stop-color="#ff4981" stop-opacity="1" />
+      <stop offset="1.0" stop-color="#ff7648" stop-opacity="1" />
+    </linearGradient>
+    <filter id="bl1997" x="-100%" y="-100%" width="300%" height="300%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="5" />
+    </filter>
+    <filter id="bl2142" x="-100%" y="-100%" width="300%" height="300%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="5" />
+    </filter>
+    <linearGradient id="arc3" x1="-91" y1="0" x2="91" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#3562ff" stop-opacity="1" />
+      <stop offset="0.3333333333333333" stop-color="#04cbff" stop-opacity="1" />
+      <stop offset="0.6666666666666666" stop-color="#36ffe7" stop-opacity="1" />
+      <stop offset="1.0" stop-color="#46aaff" stop-opacity="1" />
+    </linearGradient>
+    <filter id="bl3333" x="-100%" y="-100%" width="300%" height="300%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="5" />
+    </filter>
+    <filter id="bl3478" x="-100%" y="-100%" width="300%" height="300%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="5" />
+    </filter>
+    <linearGradient id="music" x1="0.1" y1="0" x2="0.7" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0.0" stop-color="#504696" stop-opacity="1" />
+      <stop offset="0.4" stop-color="#281572" stop-opacity="1" />
+      <stop offset="0.73" stop-color="#130c40" stop-opacity="1" />
+      <stop offset="1.0" stop-color="#473488" stop-opacity="1" />
+    </linearGradient>
+    <filter id="sh4206" x="-80%" y="-80%" width="260%" height="260%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5" />
+    </filter>
+    <clipPath id="notecrop">
+      <path d="M119 75 Q119 69 125 67 L141 63 C143 78 157 83 170 94 C185 107 184 127 168 141 Q165 144 163 140 C166 121 153 114 142 112 V163 C142 186 116 200 96 195 C72 189 74 165 92 155 Q103 148 119 148Z" fill="#ffffff" />
+    </clipPath>
+    <linearGradient id="refl" x1="0.2" y1="0" x2="0.66" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".93" />
+      <stop offset=".27" stop-color="#ffffff" stop-opacity=".18" />
+      <stop offset=".63" stop-color="#ffffff" stop-opacity=".02" />
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".55" />
+    </linearGradient>
+  </defs>
+  <path d="M128 20 H155 C181 20 194 20 207 27 C217 32 224 39 229 49 C236 62 236 75 236 101 V155 C236 181 236 194 229 207 C224 217 217 224 207 229 C194 236 181 236 155 236 H101 C75 236 62 236 49 229 C39 224 32 217 27 207 C20 194 20 181 20 155 V101 C20 75 20 62 27 49 C32 39 39 32 49 27 C62 20 75 20 101 20 Z" fill="url(#base)" />
+  <g transform="" opacity="1" clip-path="url(#plate)">
+    <circle cx="75" cy="63" r="145" fill="url(#aura0)" />
+    <circle cx="205" cy="185" r="111" fill="url(#aura1)" />
+    <circle cx="55" cy="195" r="87" fill="url(#aura2)" />
+    <g transform="translate(128 128) rotate(36)" opacity="1" id="magenta-back">
+      <g transform="" opacity="0.78" filter="url(#bl1997)">
+        <path d="M-91 0 A91 30 0 0 1 91 0" fill="none" stroke="url(#arc1)" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <path d="M-91 0 A91 30 0 0 1 91 0" fill="none" stroke="url(#arc1)" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g transform="translate(128 128) rotate(-36)" opacity="1" id="cyan-back">
+      <g transform="" opacity="0.78" filter="url(#bl3333)">
+        <path d="M-91 0 A91 30 0 0 1 91 0" fill="none" stroke="url(#arc3)" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <g opacity="0.46" filter="url(#bl3333)" transform="scale(1 -1)">
+        <circle cx="79.59039334968502" cy="14.544288607390111" r="10.5" fill="url(#arc3)" />
+      </g>
+      <path d="M-91 0 A91 30 0 0 1 91 0" fill="none" stroke="url(#arc3)" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="blue-electron" transform="scale(1 -1)">
+        <circle cx="79.59039334968502" cy="14.544288607390111" r="10.5" fill="url(#arc3)" />
+        <path d="M86.5813 -4.0825 A5.5 5.5 0 0 1 81.0659 4.1485 L79.5904 14.5443 L82.0186 12.9957 L84.1699 11.4031 L86.0369 9.7721 L87.6134 8.1081 L88.8940 6.4167 L89.8745 4.7037 L90.5515 2.9747 L90.9228 1.2357 L90.9870 -0.5075 L90.7440 -2.2489 L90.1945 -3.9828 L89.3405 -5.7032 Z" fill="url(#arc3)" />
+        <path d="M65.5995 17.4029 A5.5 5.5 0 0 0 69.2018 13.0187 L79.5904 14.5443 L78.6828 15.0714 L77.7431 15.5925 L76.7716 16.1071 L75.7688 16.6152 L74.7350 17.1164 L73.6708 17.6107 L72.5764 18.0978 L71.4525 18.5776 L70.2994 19.0497 L69.1175 19.5141 L67.9075 19.9704 L66.6697 20.4187 Z" fill="url(#arc3)" />
+        <path d="M91.0923 8.8598 A6 6 0 0 0 90.0000 13.1695 L79.5904 14.5443 L80.5675 13.9474 L81.5033 13.3433 L82.3975 12.7325 L83.2496 12.1151 L84.0592 11.4915 L84.8257 10.8621 L85.5489 10.2271 L86.2284 9.5869 L86.8638 8.9418 L87.4548 8.2921 L88.0011 7.6381 L88.5024 6.9803 Z" fill="url(#arc3)" />
+        <path d="M68.9293 23.0043 A6 6 0 0 1 74.1264 23.5106 L79.5904 14.5443 L78.7543 15.0308 L77.8909 15.5120 L77.0005 15.9879 L76.0833 16.4582 L75.1396 16.9228 L74.1699 17.3816 L73.1744 17.8343 L72.1534 18.2808 L71.1074 18.7209 L70.0368 19.1545 L68.9417 19.5815 L67.8228 20.0017 Z" fill="url(#arc3)" />
+      </g>
+    </g>
+    <g transform="translate(127 125) rotate(0) scale(1.03) translate(-128 -128)" opacity="1" id="opal-note">
+      <g transform="translate(1 8)" opacity="0.25" filter="url(#sh4206)">
+        <path d="M119 75 Q119 69 125 67 L141 63 C143 78 157 83 170 94 C185 107 184 127 168 141 Q165 144 163 140 C166 121 153 114 142 112 V163 C142 186 116 200 96 195 C72 189 74 165 92 155 Q103 148 119 148Z" fill="url(#music)" />
+      </g>
+      <g transform="translate(0.63 3)" opacity="1">
+        <path d="M119 75 Q119 69 125 67 L141 63 C143 78 157 83 170 94 C185 107 184 127 168 141 Q165 144 163 140 C166 121 153 114 142 112 V163 C142 186 116 200 96 195 C72 189 74 165 92 155 Q103 148 119 148Z" fill="#190d50" />
+      </g>
+      <g transform="translate(0.42 2)" opacity="1">
+        <path d="M119 75 Q119 69 125 67 L141 63 C143 78 157 83 170 94 C185 107 184 127 168 141 Q165 144 163 140 C166 121 153 114 142 112 V163 C142 186 116 200 96 195 C72 189 74 165 92 155 Q103 148 119 148Z" fill="#190d50" />
+      </g>
+      <g transform="translate(0.21 1)" opacity="1">
+        <path d="M119 75 Q119 69 125 67 L141 63 C143 78 157 83 170 94 C185 107 184 127 168 141 Q165 144 163 140 C166 121 153 114 142 112 V163 C142 186 116 200 96 195 C72 189 74 165 92 155 Q103 148 119 148Z" fill="#190d50" />
+      </g>
+      <path d="M119 75 Q119 69 125 67 L141 63 C143 78 157 83 170 94 C185 107 184 127 168 141 Q165 144 163 140 C166 121 153 114 142 112 V163 C142 186 116 200 96 195 C72 189 74 165 92 155 Q103 148 119 148Z" fill="url(#music)" />
+      <g transform="" opacity="1" clip-path="url(#notecrop)">
+        <path d="M119 75 Q119 69 125 67 L141 63 C143 78 157 83 170 94 C185 107 184 127 168 141 Q165 144 163 140 C166 121 153 114 142 112 V163 C142 186 116 200 96 195 C72 189 74 165 92 155 Q103 148 119 148Z" fill="none" stroke="url(#refl)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+    </g>
+    <g transform="translate(128 128) rotate(36)" opacity="1" id="magenta-front">
+      <g transform="" opacity="0.78" filter="url(#bl2142)">
+        <path d="M-91 0 A91 30 0 0 0 91 0" fill="none" stroke="url(#arc1)" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <g opacity="0.46" filter="url(#bl2142)" transform="scale(1 1)">
+        <circle cx="79.59039334968502" cy="14.544288607390111" r="10.5" fill="url(#arc1)" />
+      </g>
+      <path d="M-91 0 A91 30 0 0 0 91 0" fill="none" stroke="url(#arc1)" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="coral-electron" transform="scale(1 1)">
+        <circle cx="79.59039334968502" cy="14.544288607390111" r="10.5" fill="url(#arc1)" />
+        <path d="M86.5813 -4.0825 A5.5 5.5 0 0 1 81.0659 4.1485 L79.5904 14.5443 L82.0186 12.9957 L84.1699 11.4031 L86.0369 9.7721 L87.6134 8.1081 L88.8940 6.4167 L89.8745 4.7037 L90.5515 2.9747 L90.9228 1.2357 L90.9870 -0.5075 L90.7440 -2.2489 L90.1945 -3.9828 L89.3405 -5.7032 Z" fill="url(#arc1)" />
+        <path d="M65.5995 17.4029 A5.5 5.5 0 0 0 69.2018 13.0187 L79.5904 14.5443 L78.6828 15.0714 L77.7431 15.5925 L76.7716 16.1071 L75.7688 16.6152 L74.7350 17.1164 L73.6708 17.6107 L72.5764 18.0978 L71.4525 18.5776 L70.2994 19.0497 L69.1175 19.5141 L67.9075 19.9704 L66.6697 20.4187 Z" fill="url(#arc1)" />
+        <path d="M91.0923 8.8598 A6 6 0 0 0 90.0000 13.1695 L79.5904 14.5443 L80.5675 13.9474 L81.5033 13.3433 L82.3975 12.7325 L83.2496 12.1151 L84.0592 11.4915 L84.8257 10.8621 L85.5489 10.2271 L86.2284 9.5869 L86.8638 8.9418 L87.4548 8.2921 L88.0011 7.6381 L88.5024 6.9803 Z" fill="url(#arc1)" />
+        <path d="M68.9293 23.0043 A6 6 0 0 1 74.1264 23.5106 L79.5904 14.5443 L78.7543 15.0308 L77.8909 15.5120 L77.0005 15.9879 L76.0833 16.4582 L75.1396 16.9228 L74.1699 17.3816 L73.1744 17.8343 L72.1534 18.2808 L71.1074 18.7209 L70.0368 19.1545 L68.9417 19.5815 L67.8228 20.0017 Z" fill="url(#arc1)" />
+      </g>
+    </g>
+    <g transform="translate(128 128) rotate(-36)" opacity="1" id="cyan-front">
+      <g transform="" opacity="0.78" filter="url(#bl3478)">
+        <path d="M-91 0 A91 30 0 0 0 91 0" fill="none" stroke="url(#arc3)" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <path d="M-91 0 A91 30 0 0 0 91 0" fill="none" stroke="url(#arc3)" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  </g>
+  <path d="M128 20 H155 C181 20 194 20 207 27 C217 32 224 39 229 49 C236 62 236 75 236 101 V155 C236 181 236 194 229 207 C224 217 217 224 207 229 C194 236 181 236 155 236 H101 C75 236 62 236 49 229 C39 224 32 217 27 207 C20 194 20 181 20 155 V101 C20 75 20 62 27 49 C32 39 39 32 49 27 C62 20 75 20 101 20 Z" fill="none" stroke="url(#lip)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#plate)" />
+  <path d="M128 20 H155 C181 20 194 20 207 27 C217 32 224 39 229 49 C236 62 236 75 236 101 V155 C236 181 236 194 229 207 C224 217 217 224 207 229 C194 236 181 236 155 236 H101 C75 236 62 236 49 229 C39 224 32 217 27 207 C20 194 20 181 20 155 V101 C20 75 20 62 27 49 C32 39 39 32 49 27 C62 20 75 20 101 20 Z" fill="none" stroke="#0e0b20" stroke-width="0.68" stroke-linecap="round" stroke-linejoin="round" opacity=".19" />
+</svg>

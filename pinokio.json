@@ -1,0 +1,5 @@
+{
+  "title": "Stem Fission",
+  "description": "Unofficial web UI for Stem Fission. Split any song into vocals, drums, bass and other instruments. Low VRAM.",
+  "icon": "icon.png"
+}
