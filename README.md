@@ -19,7 +19,7 @@ Split any song into **vocals, drums, bass and other instruments** on your own co
 | **Fast** | `v1-Small` | 1.8 GB, during install | about 1 GB |
 | **Best** | `v1-Large` | 4.1 GB, on first use | about 2 GB |
 
-GPU memory is the measured peak of live tensors on an Apple GPU. Expect some more in practice, because PyTorch and the driver reserve extra.
+GPU memory is the measured peak of live tensors: both models on an Apple GPU, and Fast also on an NVIDIA GPU, with about the same result. Expect some more in practice, because PyTorch and the driver reserve extra.
 
 Best is far slower than Fast. It makes three passes over the song on NVIDIA and AMD GPUs and one on Macs. It is turned off when there is no supported GPU.
 
@@ -35,7 +35,7 @@ The app keeps only the latest song. Its stems are deleted when you start another
 | Linux | NVIDIA, or AMD through ROCm | CPU, Fast only |
 | macOS | Apple silicon, macOS 14 or later | Intel Macs are not supported |
 
-**Tested so far:** Apple silicon only (M1 Max). Windows, Linux, NVIDIA and AMD are set up but not yet tested. Please open an issue with your `logs` folder if something fails.
+**Tested so far:** Apple silicon (M1 Max), and Fast on Windows with an NVIDIA RTX A4500. Best on Windows, and Linux and AMD in general, are set up but not yet tested. Please open an issue with your `logs` folder if something fails.
 
 ### How it saves memory
 
