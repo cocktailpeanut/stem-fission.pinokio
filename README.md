@@ -4,6 +4,8 @@
 
 Split any song into **vocals, drums, bass and other instruments** on your own computer. An unofficial, minimal web UI for Meta's [Stem Fission](https://github.com/facebookresearch/stem-fission), built to run with little GPU memory.
 
+![A song split into vocals, drums, bass and other, each with its own waveform, mute, solo and volume](screenshot.png)
+
 - Drop in a song (any format FFmpeg can read, up to 30 minutes)
 - Listen to the stems in sync, with mute, solo and volume for each
 - Download single stems or a zip, as WAV (32-bit float, 44.1 kHz) or MP3 (320 kbps)
