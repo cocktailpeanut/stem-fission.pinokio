@@ -25,6 +25,8 @@ GPU memory is the measured peak of live tensors: both models on an Apple GPU, an
 
 Best is far slower than Fast. It makes three passes over the song on NVIDIA and AMD GPUs and one on Macs. It is turned off when there is no supported GPU.
 
+Use the sun or moon button at the top right to switch between the light and dark themes. The app remembers your choice.
+
 The app keeps only the latest song. Its stems are deleted when you start another song or restart the app, so download what you want to keep.
 
 **Update** gets the latest version. **Reset** deletes the installed packages, the models and the latest stems.

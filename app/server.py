@@ -15,7 +15,7 @@ from typing import Literal
 import torch
 import uvicorn
 from fastapi import FastAPI, HTTPException, Request
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, Response
 from fastapi.staticfiles import StaticFiles
 from stem_fission import save_wav
 
@@ -23,6 +23,7 @@ import engine
 
 ROOT = Path(__file__).parent
 DATA = ROOT / "data"
+THEME = ROOT / "theme.txt"  # kept here because browser storage is tied to the port, which can change
 MODEL = {"fast": "v1-Small", "best": "v1-Large"}
 STEMS = ("vocals", "drums", "bass", "other")
 MAX_MINUTES = 30
@@ -179,7 +180,30 @@ def download_stem(job_id: str, stem: Literal[STEMS], format: Literal["wav", "mp3
     return FileResponse(folder / f"{stem}.{format}", filename=f"{name} - {stem}.{format}")
 
 
-app.mount("/", StaticFiles(directory=ROOT / "static", html=True))
+@app.get("/theme.js", include_in_schema=False)
+def theme():
+    """Sets the theme before the page is drawn. Until one is chosen, it starts with the one the computer uses."""
+    saved = THEME.read_text().strip() if THEME.exists() else ""
+    value = f'"{saved}"' if saved in ("light", "dark") else 'matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"'
+    return Response(f"document.documentElement.dataset.theme = {value}\n", media_type="text/javascript", headers={"Cache-Control": "no-store"})
+
+
+@app.post("/api/theme", include_in_schema=False)
+def save_theme(value: Literal["light", "dark"]):
+    THEME.write_text(value)
+    return {"theme": value}
+
+
+class FreshFiles(StaticFiles):
+    """Makes browsers check for a newer page each time, so an update is not hidden by an old copy."""
+
+    def file_response(self, *args, **kwargs):
+        response = super().file_response(*args, **kwargs)
+        response.headers["Cache-Control"] = "no-cache"
+        return response
+
+
+app.mount("/", FreshFiles(directory=ROOT / "static", html=True))
 
 if __name__ == "__main__":
     shutil.rmtree(DATA, ignore_errors=True)

@@ -397,6 +397,19 @@ $("#cancel").onclick = async () => {
   $("#stage").textContent = "Stopping…"
   await api("/api/cancel", { method: "POST" }).catch(() => {})
 }
+function setTheme(theme) {
+  document.documentElement.dataset.theme = theme
+  const label = `Switch to ${theme === "dark" ? "light" : "dark"} theme`
+  $("#theme").title = label
+  $("#theme").setAttribute("aria-label", label)
+}
+$("#theme").onclick = () => {
+  const theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark"
+  setTheme(theme)
+  paint()
+  api(`/api/theme?value=${theme}`, { method: "POST" }).catch(() => {})
+}
+setTheme(document.documentElement.dataset.theme)
 $("#again").onclick = () => { closePlayer(); fail("") }
 $("#play").onclick = toggle
 $("#rewind").onclick = () => seek(0)
@@ -413,7 +426,6 @@ addEventListener("keydown", event => {
   action()
 })
 new ResizeObserver(() => { paint(); place() }).observe($("#tracks"))
-matchMedia("(prefers-color-scheme: dark)").addEventListener("change", paint)
 document.fonts.ready.then(paint)
 
 refreshInfo().catch(() => {})

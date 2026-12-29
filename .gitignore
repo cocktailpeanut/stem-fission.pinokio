@@ -14,4 +14,5 @@ venv
 /app/env/
 /app/weights/
 /app/data/
+/app/theme.txt
 __pycache__/

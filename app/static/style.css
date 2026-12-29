@@ -2,17 +2,17 @@
 @font-face { font-family: Archivo; font-weight: 400 600; font-display: swap; src: url(fonts/archivo-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
 
 :root {
+  color-scheme: light;
   --bg: #f1f1f4; --panel: #fff; --well: #fff; --control: #f1f1f4; --line: #e4e4e9; --text: #16161a; --muted: #63636e;
   --accent: #16161a; --accent-hover: #37373f; --on-accent: #fff; --wave: #3a2a9c; --wave-peak: #c3bdea; --idle: #dcdce2;
   --mute: #c93a32; --on-mute: #fff; --solo: #f7c62f; --on-solo: #2a2104; --error: #b3261e;
   --head: 248px;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #2a2a30; --panel: #18181b; --well: #121214; --control: #2a2a30; --line: #2c2c32; --text: #f2f2f5; --muted: #a0a0ab;
-    --accent: #f2f2f5; --accent-hover: #d2d2da; --on-accent: #16161a; --wave: #aca0ff; --wave-peak: #4b4579; --idle: #3a3a42;
-    --mute: #f0685e; --on-mute: #2a0704; --solo: #f7cd4b; --error: #ff9a90;
-  }
+[data-theme=dark] {
+  color-scheme: dark;
+  --bg: #2a2a30; --panel: #18181b; --well: #121214; --control: #2a2a30; --line: #2c2c32; --text: #f2f2f5; --muted: #a0a0ab;
+  --accent: #f2f2f5; --accent-hover: #d2d2da; --on-accent: #16161a; --wave: #aca0ff; --wave-peak: #4b4579; --idle: #3a3a42;
+  --mute: #f0685e; --on-mute: #2a0704; --solo: #f7cd4b; --error: #ff9a90;
 }
 
 *, ::before { box-sizing: border-box; }
@@ -47,6 +47,9 @@ h1 { display: flex; flex: none; align-items: center; gap: 9px; width: calc(var(-
 #song { display: flex; flex: 1; align-items: baseline; gap: 12px; min-width: 0; }
 #title { overflow: hidden; font-size: 15px; text-overflow: ellipsis; white-space: nowrap; }
 #detail, #device { flex: none; color: var(--muted); font-size: 13px; }
+
+#theme { flex: none; margin: 0 -6px; }
+[data-theme=dark] .i-moon, :root:not([data-theme=dark]) .i-sun { display: none; }
 
 /* Tracks */
 #tracks { position: relative; display: grid; grid-template: 28px minmax(0, 1fr) / var(--head) minmax(0, 1fr); overflow: hidden; background: var(--well); }
